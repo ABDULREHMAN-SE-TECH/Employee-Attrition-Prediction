@@ -6,7 +6,7 @@
 |:---:|:---:|:---:|:---:|:---:|
 | **10,000 rows** | **Random Forest** | **98.25%** | **94.49%** | **0.9802** |
 
-[View research report (PDF)](docs/Employee_Attrition_Research_Report_Footer_Clean.pdf) · [View presentation](docs/Employee_Attrition_Research_Presentation_6_Slides.pptx) · [Open notebook](notebooks/Employee_Attrition_10000_Google_Colab.ipynb)
+[View research report (PDF)](docs/ML_PROJECT_REPORT_FULL_FINAL.pdf) · [View presentation](docs/Employee_Attrition_Research_Presentation_6_Slides.pptx) · [Open notebook](notebooks/Employee_Attrition_10000_Google_Colab.ipynb)
 
 Project students (from the original submitted article): **Abdul Rehman** and **Muhammad Rizwan**.
 
